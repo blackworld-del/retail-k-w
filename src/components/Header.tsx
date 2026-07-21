@@ -27,7 +27,7 @@ export function Header() {
               <KeyRound className="w-5 h-5 sm:w-6 sm:h-6 text-white" />
             </div>
             <span className="text-xl sm:text-2xl font-black tracking-tight">
-              Key<span className="text-coral">Drop</span>
+              Yurwin
             </span>
           </a>
 

@@ -1,10 +1,26 @@
 import { KeyRound, ArrowUp } from "lucide-react";
 
-const footerLinks = {
-  Products: ["Windows 11 Home", "Windows 11 Pro", "Office 2024 Home", "Office 2024 Pro", "Microsoft 365", "Bundles"],
-  Support: ["Contact Us", "Activation Help", "Refund Policy", "FAQ"],
-  Company: ["About Us", "Blog", "Careers", "Press"],
-  Legal: ["Terms of Service", "Privacy Policy", "Refund Policy", "Licensing Info"],
+const footerLinks: Record<string, { label: string; href: string }[]> = {
+  Products: [
+    { label: "Windows 11 Home", href: "/products/windows-11-home" },
+    { label: "Windows 11 Pro", href: "/products/windows-11-pro" },
+  ],
+  About: [
+    { label: "About Us", href: "/company/about" },
+    { label: "Blog", href: "/company/blog" },
+    { label: "FAQ", href: "/faq" },
+  ],
+  Support: [
+    { label: "Contact Us", href: "/support/contact" },
+    { label: "Activation Help", href: "/support/activation" },
+    { label: "Key Support", href: "/support/key-support" },
+  ],
+  Legal: [
+    { label: "Terms of Service", href: "/legal/terms" },
+    { label: "Privacy Policy", href: "/legal/privacy" },
+    { label: "Refund Policy", href: "/legal/refund" },
+    { label: "Licensing Info", href: "/legal/licensing" },
+  ],
 };
 
 export function Footer() {
@@ -42,11 +58,11 @@ export function Footer() {
                 <KeyRound className="w-5 h-5 text-white" />
               </div>
               <span className="text-xl font-black tracking-tight">
-                Key<span className="text-coral">Drop</span>
+                Yurwin
               </span>
             </div>
             <p className="text-cream/50 text-sm leading-relaxed mb-6">
-              Genuine software keys at prices that make sense. No nonsense, no subscriptions (unless you want one).
+              Genuine Windows 11 keys at prices that make sense. No nonsense, no subscriptions.
             </p>
             {/* Social-style decorative icons */}
             <div className="flex gap-2">
@@ -69,12 +85,12 @@ export function Footer() {
               </h4>
               <ul className="space-y-2.5">
                 {links.map((link) => (
-                  <li key={link}>
+                  <li key={link.label}>
                     <a
-                      href="#"
+                      href={link.href}
                       className="text-sm text-cream/60 hover:text-cream transition-colors"
                     >
-                      {link}
+                      {link.label}
                     </a>
                   </li>
                 ))}
@@ -85,7 +101,7 @@ export function Footer() {
 
         {/* Bottom bar */}
         <div className="mt-12 sm:mt-16 pt-6 border-t border-cream/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-cream/30">
-          <p>&copy; {new Date().getFullYear()} KeyDrop. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Yurwin. All rights reserved.</p>
           <p className="flex items-center gap-1">
             Made with
             <span className="inline-block w-3 h-3 bg-coral rounded-sm" />

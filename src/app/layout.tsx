@@ -14,16 +14,14 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "KeyDrop — Digital Keys, Zero Nonsense",
+  title: "Yurwin — Digital Keys, Zero Nonsense",
   description:
-    "Grab genuine Windows & Office licenses at prices that won't make your wallet cry. Instant delivery, legit keys, no funny business.",
+    "Grab genuine Windows 11 licenses at prices that won't make your wallet cry. Instant delivery, legit keys, no funny business.",
   keywords: [
     "Windows 11 key",
-    "Office 2024",
     "digital license",
     "software keys",
     "cheap Windows",
-    "Microsoft Office key",
   ],
   icons: {
     icon: "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔑</text></svg>",
@@ -39,7 +37,13 @@ export default function RootLayout({
     <html lang="en" suppressHydrationWarning>
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased bg-cream text-ink`}
+        suppressHydrationWarning
       >
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `[].slice.call(document.body.attributes).forEach(function(a){if(/^(__processed|bis_)/.test(a.name))document.body.removeAttribute(a.name)})`,
+          }}
+        />
         {children}
         <Toaster />
       </body>

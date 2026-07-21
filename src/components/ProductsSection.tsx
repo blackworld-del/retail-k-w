@@ -5,13 +5,8 @@ import { products, type Product } from "@/lib/products";
 import {
   Monitor,
   Laptop,
-  FileText,
-  Briefcase,
-  Users,
-  Package,
   Check,
   Star,
-  X,
   ArrowRight,
 } from "lucide-react";
 import {
@@ -24,17 +19,11 @@ import {
 const iconMap: Record<string, React.ComponentType<{ className?: string }>> = {
   Monitor,
   Laptop,
-  FileText,
-  Briefcase,
-  Users,
-  Package,
 };
 
 const categories = [
   { key: "all", label: "All Products" },
   { key: "windows", label: "Windows" },
-  { key: "office", label: "Office" },
-  { key: "bundles", label: "Bundles" },
 ];
 
 function BadgeTag({ text, color }: { text: string; color: string }) {

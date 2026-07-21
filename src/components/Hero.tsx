@@ -34,7 +34,7 @@ export function Hero() {
 
           {/* Subheading */}
           <p className="text-lg sm:text-xl text-muted-foreground max-w-xl mx-auto mb-8 sm:mb-10 leading-relaxed">
-            Windows, Office, and more — real licenses, instant delivery, 
+            Windows 11 licenses — real keys, instant delivery, 
             and prices that don't require a second mortgage. 
             <span className="highlight-marker font-semibold"> Seriously.</span>
           </p>
